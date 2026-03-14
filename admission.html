@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ADMISIOON FORM OF A STUDENT</title>
+        <style>
+            form{
+    width: 600px;
+    margin: auto;
+    padding: 25px;
+    background-color: rgb(196, 248, 255);
+    border-radius: 25px;
+    box-shadow: 5px 5px 15px rgb(89,103,232);
+}
+h2{
+    text-align: center;
+    color: #003366;
+}
+body{
+    font-family: Robot;
+    background-color: rgb(37, 133, 197);
+}
+input,select,textarea{
+  
+    width: 95%;
+    margin: 5px;
+    padding: 8px;
+
+}
+lable{
+    font-weight: bold;
+}
+input[type=radio],input[type=checkbox]{
+    width: auto;
+}
+
+        </style>
+    </head>
+    <body>
+        <form>
+            <h2>Student Admission Form</h2>
+            <fieldset>
+                <legend>Personal Details</legend>
+            <lable>Full Name</lable>
+            <input type="text"required  autofocus placeholder="enter the full name" >
+            <lable>Email</lable>
+            <input type="email" required placeholder="enter your email">
+            <label>Password</label>
+            <input type="password" min="6" requires>
+            <lable> Moblie Number</lable>
+            <input tye="tel" pattern="[0-9] {10}">
+            <lable>Date  of Birth</lable>
+            <input type="date" >
+            <lable>Age</lable>
+            <input type="number" min="18" max="60">
+            <fieldset>
+             <legend>Academic Details</legend>
+             <lable>Course</lable>
+             <select>
+                <option name="">select</option>
+                <option>Btech</option>
+                <option>BCA</option>
+                <option>MBA</option>
+                <optoon>M.Tech</option>
+                    <option>Arts And Science</option>
+             </select>
+             <lable>Branch</lable>
+             <input type="text" list="branches">
+             <datalist id="branches">
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>AIDS</option>
+                <lable>Percentage</lable>
+                <input type="range" min="35" max="100">
+             </datalist>
+            </fieldset>
+            <fieldset>
+                <legend>Preferences</legend>
+                <lable>Gender</lable>
+               
+               <br> <input type="radio" name="Gender">Female
+                  <input type="radio" name="Gender">Male
+              <br> <label>Language Known</label>
+              <br> <input type="checkbox">Telugu
+              <br> <input type="checkbox">Hindi
+               <br>-<input type="checkbox">English
+             <br> <lable>Submit Documents</lable>
+              <input type="file">
+              <lable>Feedback</lable>
+              <textarea rows="5"></textarea>
+            </fieldset>
+            <button>Submit</button>
+            <button>cance</button>
+        </form>
+    </body>
+
+</html>

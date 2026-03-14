@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <ul id="list"></ul>
+
+    <script>
+        // Correct variable name
+        let lis = [10, 20, "name", 12.30];
+        console.log(lis);
+
+        // Loop through array
+        lis.forEach(function(item, index) {
+            console.log(index + ": " + item);
+        });
+
+        // Fruits array
+        let fruits = ["apple", "Orange", "banana"];
+
+        // Arrow function
+        fruits.forEach((fruit) => {
+            console.log(fruit);
+        });
+
+        // Function
+        function message() {
+            console.log("welcome");
+        }
+
+        message();
+        function add(a,b){
+            return a+b;
+        }
+        let result=add(10,20);
+        console.log(add(30,50));
+        //arrow funxtion
+        const multiply=(a,b)=>{
+            return a*b;
+        }
+        console.log(multiply(20,30));
+        //arrow functions without any arguements
+        let greet=()=>{
+            console.log("Hi, Good Morning");
+        }
+        greet();
+    </script>
+
+</body>
+</html>
